@@ -1,0 +1,14 @@
+# 原始导出（含买家 PII / 店铺经营数据），不入库
+data/
+
+# 凭证
+.env
+.env.*
+!.env.example
+.omp/mcp.json
+
+# 本地环境与产物
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
